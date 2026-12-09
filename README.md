@@ -44,7 +44,7 @@ flowchart TD
 | Risks and delivery monitoring | [RAID log](docs/08-raid-and-delivery.md) |
 | Training, pilot and change management | [Change plan](docs/09-change-and-implementation.md) |
 | Synthetic dataset and definitions | [CSV](data/transfer_requests.csv) · [Data dictionary](docs/10-data-dictionary.md) |
-| Operational KPI analysis | [SQL](sql/analysis.sql) · [Results](sql/results.txt) · [KPI summary](data/kpi_summary.csv) |
+| Operational KPI analysis | [SQL](sql/analysis.sql) · [Results](sql/results.txt) · [KPI summary](data/kpi_summary.csv) · [Excel KPI workbook](data/dealer_operations_kpis.xlsx) |
 
 ## Reproduce the analysis
 Run `python3 sql/run_analysis.py` from the repository root. Python standard library only. UAT cases are designed but not executed against a deployed system.

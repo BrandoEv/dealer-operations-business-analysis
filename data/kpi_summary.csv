@@ -1,0 +1,5 @@
+KPI,Synthetic baseline,Proposed target,Unit
+Requests,100,,count
+Average readiness,5.13,3.5,business days
+Rework rate,30,10,percent
+Within SLA,65,90,percent

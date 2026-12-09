@@ -1,0 +1,12 @@
+requests | avg_readiness_days | rework_pct | within_5_days_pct
+100 | 5.13 | 30.0 | 65.0
+
+exception_reason | requests | pct_of_rework
+Missing authorization | 12 | 40.0
+Account detail mismatch | 9 | 30.0
+Incomplete form | 6 | 20.0
+Duplicate request | 3 | 10.0
+
+group_name | requests | average_days
+First pass | 70 | 4.1
+Returned for correction | 30 | 7.53

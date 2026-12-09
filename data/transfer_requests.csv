@@ -1,0 +1,101 @@
+request_id,account_type,intake_channel,readiness_business_days,rework_flag,exception_reason,final_status
+TR-001,TFSA,Advisor email,4,1,Account detail mismatch,Ready for dispatch
+TR-002,RRSP,Manual form,2,1,Missing authorization,Ready for dispatch
+TR-003,Non-registered,Advisor email,3,1,Missing authorization,Ready for dispatch
+TR-004,TFSA,Manual form,5,1,Incomplete form,Ready for dispatch
+TR-005,RRSP,Advisor email,4,1,Missing authorization,Ready for dispatch
+TR-006,Non-registered,Manual form,4,0,None,Ready for dispatch
+TR-007,TFSA,Advisor email,3,0,None,Ready for dispatch
+TR-008,RRSP,Manual form,3,0,None,Ready for dispatch
+TR-009,Non-registered,Advisor email,4,0,None,Ready for dispatch
+TR-010,TFSA,Manual form,2,0,None,Ready for dispatch
+TR-011,RRSP,Advisor email,2,0,None,Ready for dispatch
+TR-012,Non-registered,Manual form,5,0,None,Ready for dispatch
+TR-013,TFSA,Advisor email,2,0,None,Ready for dispatch
+TR-014,RRSP,Manual form,4,0,None,Ready for dispatch
+TR-015,Non-registered,Advisor email,4,0,None,Ready for dispatch
+TR-016,TFSA,Manual form,4,0,None,Ready for dispatch
+TR-017,RRSP,Advisor email,2,0,None,Ready for dispatch
+TR-018,Non-registered,Manual form,5,0,None,Ready for dispatch
+TR-019,TFSA,Advisor email,2,0,None,Ready for dispatch
+TR-020,RRSP,Manual form,5,0,None,Ready for dispatch
+TR-021,Non-registered,Advisor email,2,0,None,Ready for dispatch
+TR-022,TFSA,Manual form,4,0,None,Ready for dispatch
+TR-023,RRSP,Advisor email,4,0,None,Ready for dispatch
+TR-024,Non-registered,Manual form,3,0,None,Ready for dispatch
+TR-025,TFSA,Advisor email,2,0,None,Ready for dispatch
+TR-026,RRSP,Manual form,2,0,None,Ready for dispatch
+TR-027,Non-registered,Advisor email,3,0,None,Ready for dispatch
+TR-028,TFSA,Manual form,4,0,None,Ready for dispatch
+TR-029,RRSP,Advisor email,2,0,None,Ready for dispatch
+TR-030,Non-registered,Manual form,3,0,None,Ready for dispatch
+TR-031,TFSA,Advisor email,2,0,None,Ready for dispatch
+TR-032,RRSP,Manual form,5,0,None,Ready for dispatch
+TR-033,Non-registered,Advisor email,4,0,None,Ready for dispatch
+TR-034,TFSA,Manual form,5,0,None,Ready for dispatch
+TR-035,RRSP,Advisor email,4,0,None,Ready for dispatch
+TR-036,Non-registered,Manual form,3,0,None,Ready for dispatch
+TR-037,TFSA,Advisor email,4,0,None,Ready for dispatch
+TR-038,RRSP,Manual form,4,0,None,Ready for dispatch
+TR-039,Non-registered,Advisor email,3,0,None,Ready for dispatch
+TR-040,TFSA,Manual form,4,0,None,Ready for dispatch
+TR-041,RRSP,Advisor email,2,0,None,Ready for dispatch
+TR-042,Non-registered,Manual form,3,0,None,Ready for dispatch
+TR-043,TFSA,Advisor email,3,0,None,Ready for dispatch
+TR-044,RRSP,Manual form,3,0,None,Ready for dispatch
+TR-045,Non-registered,Advisor email,5,0,None,Ready for dispatch
+TR-046,TFSA,Manual form,5,0,None,Ready for dispatch
+TR-047,RRSP,Advisor email,4,0,None,Ready for dispatch
+TR-048,Non-registered,Manual form,3,0,None,Ready for dispatch
+TR-049,TFSA,Advisor email,4,0,None,Ready for dispatch
+TR-050,RRSP,Manual form,2,0,None,Ready for dispatch
+TR-051,Non-registered,Advisor email,3,0,None,Ready for dispatch
+TR-052,TFSA,Manual form,2,0,None,Ready for dispatch
+TR-053,RRSP,Advisor email,4,0,None,Ready for dispatch
+TR-054,Non-registered,Manual form,5,0,None,Ready for dispatch
+TR-055,TFSA,Advisor email,4,0,None,Ready for dispatch
+TR-056,RRSP,Manual form,2,0,None,Ready for dispatch
+TR-057,Non-registered,Advisor email,3,0,None,Ready for dispatch
+TR-058,TFSA,Manual form,4,0,None,Ready for dispatch
+TR-059,RRSP,Advisor email,3,0,None,Ready for dispatch
+TR-060,Non-registered,Manual form,5,0,None,Ready for dispatch
+TR-061,TFSA,Advisor email,5,0,None,Ready for dispatch
+TR-062,RRSP,Manual form,5,0,None,Ready for dispatch
+TR-063,Non-registered,Advisor email,3,0,None,Ready for dispatch
+TR-064,TFSA,Manual form,4,0,None,Ready for dispatch
+TR-065,RRSP,Advisor email,3,0,None,Ready for dispatch
+TR-066,Non-registered,Manual form,7,1,Missing authorization,Ready for dispatch
+TR-067,TFSA,Advisor email,10,1,Incomplete form,Ready for dispatch
+TR-068,RRSP,Manual form,10,1,Missing authorization,Ready for dispatch
+TR-069,Non-registered,Advisor email,8,1,Duplicate request,Ready for dispatch
+TR-070,TFSA,Manual form,10,1,Account detail mismatch,Ready for dispatch
+TR-071,RRSP,Advisor email,9,1,Missing authorization,Ready for dispatch
+TR-072,Non-registered,Manual form,10,1,Account detail mismatch,Ready for dispatch
+TR-073,TFSA,Advisor email,9,1,Account detail mismatch,Ready for dispatch
+TR-074,RRSP,Manual form,8,1,Missing authorization,Ready for dispatch
+TR-075,Non-registered,Advisor email,7,1,Duplicate request,Ready for dispatch
+TR-076,TFSA,Manual form,7,1,Account detail mismatch,Ready for dispatch
+TR-077,RRSP,Advisor email,10,1,Incomplete form,Ready for dispatch
+TR-078,Non-registered,Manual form,9,1,Duplicate request,Ready for dispatch
+TR-079,TFSA,Advisor email,6,1,Incomplete form,Ready for dispatch
+TR-080,RRSP,Manual form,6,1,Missing authorization,Ready for dispatch
+TR-081,Non-registered,Advisor email,6,1,Account detail mismatch,Ready for dispatch
+TR-082,TFSA,Manual form,7,1,Missing authorization,Ready for dispatch
+TR-083,RRSP,Advisor email,7,1,Account detail mismatch,Ready for dispatch
+TR-084,Non-registered,Manual form,9,1,Missing authorization,Ready for dispatch
+TR-085,TFSA,Advisor email,10,1,Missing authorization,Ready for dispatch
+TR-086,RRSP,Manual form,6,1,Incomplete form,Ready for dispatch
+TR-087,Non-registered,Advisor email,9,1,Incomplete form,Ready for dispatch
+TR-088,TFSA,Manual form,9,1,Missing authorization,Ready for dispatch
+TR-089,RRSP,Advisor email,10,1,Account detail mismatch,Ready for dispatch
+TR-090,Non-registered,Manual form,9,1,Account detail mismatch,Ready for dispatch
+TR-091,TFSA,Advisor email,10,0,None,Ready for dispatch
+TR-092,RRSP,Manual form,8,0,None,Ready for dispatch
+TR-093,Non-registered,Advisor email,10,0,None,Ready for dispatch
+TR-094,TFSA,Manual form,6,0,None,Ready for dispatch
+TR-095,RRSP,Advisor email,6,0,None,Ready for dispatch
+TR-096,Non-registered,Manual form,10,0,None,Ready for dispatch
+TR-097,TFSA,Advisor email,8,0,None,Ready for dispatch
+TR-098,RRSP,Manual form,8,0,None,Ready for dispatch
+TR-099,Non-registered,Advisor email,6,0,None,Ready for dispatch
+TR-100,TFSA,Manual form,8,0,None,Ready for dispatch

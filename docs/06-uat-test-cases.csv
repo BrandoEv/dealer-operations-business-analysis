@@ -1,0 +1,13 @@
+test_id,requirement,precondition,steps,expected_result,actual_result,status,owner
+"T01","R01","Valid mandatory data","submit","unique ID and Submitted status are created","","Not run","Business UAT"
+"T02","R02","Missing authorization","submit","Exception is set and approval is blocked","","Not run","Business UAT"
+"T03","R03","Matching active reference and transfer type","submit","flag duplicate and block approval until resolved","","Not run","Business UAT"
+"T04","R04","Assigned exception","correct and resubmit","owner and reason retained under original ID","","Not run","Business UAT"
+"T05","R05","Complete request","submitter attempts approval","deny; separate authorized reviewer may approve","","Not run","Business UAT"
+"T06","R06","Status change","save","append immutable audit event; normal users cannot edit","","Not run","Business UAT"
+"T07","R07","Synthetic baseline data","calculate metrics","100 cases, 5.13 days, 30% rework and 65% within SLA","","Not run","Business UAT"
+"T08","R08","Assigned or due exception","trigger notification","owner notified without sensitive identifiers","","Not run","Business UAT"
+"T09","R09","Advisor A","opens unassigned Advisor B case","access denied","","Not run","Business UAT"
+"T10","R10","Failed save","retry with same submission token","exactly one case exists","","Not run","Business UAT"
+"T11","R03","Confirmed duplicate","Close with reason","Closed duplicate; excluded from readiness denominator","","Not run","Business UAT"
+"T12","R05","Unresolved exception","Independent reviewer attempts approval","Approval denied","","Not run","Business UAT"

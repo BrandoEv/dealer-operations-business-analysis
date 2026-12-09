@@ -1,0 +1,11 @@
+requirement_id,user_story,acceptance_id,test_cases,validation_status
+R01,US01,AC01,T01,Pending stakeholder validation
+R02,US02,AC02,T02,Pending stakeholder validation
+R03,US03,AC03,T03; T11,Pending stakeholder validation
+R04,US04,AC04,T04,Pending stakeholder validation
+R05,US05,AC05,T05; T12,Pending stakeholder validation
+R06,US06,AC06,T06,Pending stakeholder validation
+R07,US07,AC07,T07,Pending stakeholder validation
+R08,US08,AC08,T08,Pending stakeholder validation
+R09,US09,AC09,T09,Pending stakeholder validation
+R10,US10,AC10,T10,Pending stakeholder validation
